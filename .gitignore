@@ -1,0 +1,8 @@
+# ค่าลับ (WiFi / MQTT) — ห้าม commit ก๊อปจาก secrets.example.h แล้วกรอกเอง
+secrets.h
+
+# ไฟล์ build ของ Arduino IDE / arduino-cli
+build/
+*.bin
+*.elf
+*.map
