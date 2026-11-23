@@ -7,10 +7,10 @@
 #define WIFI_SSID "YOUR_WIFI_NAME"
 #define WIFI_PASS "YOUR_WIFI_PASSWORD"
 
-// HiveMQ Cloud: หน้า Overview ของ cluster → "Cluster URL" (ไม่ต้องใส่ https:// หรือพอร์ต)
-// ตัวอย่าง: "abcdef0123456789.s1.eu.hivemq.cloud"
-#define MQTT_HOST "YOUR_CLUSTER.s1.eu.hivemq.cloud"
+// EMQX Cloud Serverless: หน้า Deployment Overview → "Address" (ก๊อปเฉพาะชื่อโฮสต์
+// ไม่ต้องใส่ mqtts:// หรือ :8883) ตัวอย่างรูปแบบ: "a1b2c3d4.ala.asia-southeast1.emqxsl.com"
+#define MQTT_HOST "YOUR_DEPLOYMENT.ala.asia-southeast1.emqxsl.com"
 
-// HiveMQ Cloud: หน้า Access Management → ผู้ใช้ของบอร์ด (ตาม PROTOCOL คือ esp32-farm)
+// EMQX: หน้า Access Control → Authentication → ผู้ใช้ของบอร์ด (ตาม PROTOCOL คือ esp32-farm)
 #define MQTT_USER "esp32-farm"
 #define MQTT_PASS "YOUR_MQTT_PASSWORD"
